@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J'dore - Shopping Cart</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .cart-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .cart-table th { background: #C0C0C0; padding: 1rem; text-align: left; }
+        .cart-table td { padding: 1rem; border-bottom: 1px solid #eee; }
+        .qty-input { width: 60px; padding: 0.5rem; text-align: center; border: 1px solid #ddd; border-radius: 8px; }
+        .remove-btn { background: #d32f2f; color: white; border: none; padding: 0.5rem 1rem; border-radius: 8px; cursor: pointer; }
+        .remove-btn:hover { background: #b71c1c; }
+        .total-row { font-weight: bold; background: #f0f0f0; }
+        .cart-actions { text-align: center; margin: 2rem 0; }
+        .btn { padding: 1rem 2rem; margin: 0.5rem; border: none; border-radius: 8px; cursor: pointer; font-size: 1.1rem; }
+        .btn-clear { background: #e91e63; color: white; }
+        .btn-checkout { background: #8B4513; color: white; }
+        .btn-close { background: #666; color: white; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo"><a href="index.html"><img src="../assets/J'dore_Home_Appliances.png" alt="Logo"></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html" class="active">Cart <span class="cart-badge">0</span></a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="invoices.html">Invoices</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Your Shopping Cart</h1>
+
+        <div id="cart-container">
+            <table class="cart-table" id="cart-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                        <th>Discount (10%)</th>
+                        <th>Tax (16.5% GCT)</th>
+                        <th>Total</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items"></tbody>
+            </table>
+
+            <div style="text-align:right; font-size:1.4rem; margin:2rem 0; padding:1rem; background:#f9f9f9; border-radius:12px;">
+                <strong>Grand Total: $<span id="grand-total">0</span></strong>
+            </div>
+
+            <div class="cart-actions">
+                <button class="btn btn-clear" onclick="clearCart()">Clear All</button>
+                <button class="btn btn-checkout" onclick="location.href='checkout.html'">Proceed to Checkout</button>
+                <button class="btn btn-close" onclick="location.href='products.html'">Continue Shopping</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>J'dore Home Appliances 2025 | Email: jdorehomeapplicanes@gmail.com | 876-213-3955</p>
+        <div class="social-links">
+            <a href="https://wa.me/18762133955">WhatsApp</a>
+            <a href="https://instagram.com">Instagram</a>
+            <a href="https://twitter.com">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

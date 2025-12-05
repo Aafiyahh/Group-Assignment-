@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J'dore Home Appliances - Login</title>
+    
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <!-- Correct path: assets folder is in the same level -->
+                    <img src="../assets/J'dore_Home_Appliances.png" alt="J'dore Logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart <span class="cart-badge">0</span></a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="invoices.html">Invoices</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Welcome to J'dore Home Appliances!</h1>
+        <p class="hero-text">Login here to continue shopping for luxury and chic appliances</p>
+
+        <form id="login-form">
+            <label>TRN (Tax Registration Number):</label>
+            <input type="text" id="trn" placeholder="e.g. 123-456-789" required>
+
+            <label>Password:</label>
+            <input type="password" id="password" placeholder="Enter your password here" required>
+
+            <p id="login-error" style="color:red; text-align:center; margin:1rem 0; font-weight:bold;"></p>
+            <p id="attempts-left" style="text-align:center; font-weight:bold; color:#8B4513; margin-bottom:1rem;"></p>
+
+            <button type="submit">Login</button>
+            <button type="reset">Clear</button>
+        </form>
+
+        <div class="auth-link">
+            Are you a new customer? 
+            <a href="register.html">REGISTER HERE</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>J'dore Home Appliances 2025 | Email: jdorehomeapplicanes@gmail.com | 876-213-3955</p>
+        <div class="social-links">
+            <a href="https://wa.me/18762133955" target="_blank">WhatsApp</a>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

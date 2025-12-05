@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J'dore Home Appliances - Register</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="../assets/J'dore_Home_Appliances.png" alt="J'dore Logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Login</a></li>
+                <li><a href="register.html" class="active">Register</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="invoices.html">Invoices</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Create Your Account</h1>
+        <p class="hero-text">Join J'dore and enjoy exclusive access to premium appliances</p>
+
+        <form id="register-form">
+            <label>Full Name:</label>
+            <input type="text" id="name" placeholder="Enter your full name here" required>
+
+            <label>TRN (Tax Registration Number):</label>
+            <input type="text" id="trn" placeholder="e.g. 123-456-789" required>
+
+            <label>Email Address:</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <label>Phone Number:</label>
+            <input type="text" id="phone" placeholder="876-123-4567" required>
+
+            <label>Gender:</label>
+            <select id="gender" required>
+                <option value="" disabled selected>Select gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+                <option>Rather not say</option>
+
+            </select>
+
+            <label>Date of Birth:</label>
+            <input type="date" id="dob" required>
+
+            <label>Password (min. 8 characters):</label>
+            <input type="password" id="password" minlength="8" placeholder="Create a strong password" required>
+
+            <button type="submit">Register</button>
+            <button type="reset">Cancel</button>
+        </form>
+
+        <div class="auth-link">
+            Do you already have an account? 
+            <a href="index.html">LOGIN HERE</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>J'dore Home Appliances &copy; 2025 | Email: jdorehomeapplicanes@gmail.com | 876-213-3955</p>
+        <div class="social-links">
+            <a href="https://wa.me/18762133955">WhatsApp</a>
+            <a href="https://instagram.com">Instagram</a>
+            <a href="https://twitter.com">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

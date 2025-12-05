@@ -1,0 +1,358 @@
+/* ============================================================= */
+/* J'DORE HOME APPLIANCES - FINAL IA#3 STYLE.CSS                */
+/* Students: Jamie-Lee Foreman, Aafiyah Walker and Kristen Barham*/
+/* Colors: Beige (#F5F5DC), Silver (#C0C0C0), Cream (#EDE7D0)    */
+/* ============================================================= */
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: 'Times New Roman', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f0e6;
+    color: #444;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ====================== NAVBAR ====================== */
+.navbar {
+    background: #C0C0C0;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo img { height: 100px; }
+.nav-links { list-style: none; display: flex; gap: 2rem; }
+.nav-links a {
+    color: #000;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.nav-links a:hover,
+.nav-links a.active { background: #8B4513; color: white; }
+
+/* CART BADGE */
+.cart-badge {
+    background: #8B4513;
+    color: white;
+    border-radius: 50%;
+    padding: 0.2rem .6rem;
+    font-size: .8rem;
+    margin-left: 6px;
+    min-width: 20px;
+    display: inline-block;
+    text-align: center;
+}
+
+/* ====================== MAIN & FORMS ====================== */
+main { min-height: 80vh; padding: 2rem 5%; max-width: 1300px; margin: 0 auto; }
+h1 { text-align: center; color: #8B4513; font-size: 2.4rem; margin: 1.5rem 0; font-weight: 700; }
+.hero-text { text-align: center; font-size: 1.15rem; color: #5D4037; max-width: 800px; margin: 1.5rem auto 3rem; line-height: 1.7; font-style: italic; }
+
+form {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 16px;
+    max-width: 550px;
+    margin: 2rem auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+input, select, textarea {
+    width: 100%;
+    padding: 0.9rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+button {
+    background: #8B4513;
+    color: white;
+    padding: 0.9rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 0.5rem;
+}
+button:hover { background: #A0522D; }
+
+/* ====================== PRODUCT GRID ====================== */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+.product-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+.product-card:hover { transform: translateY(-8px); }
+.product-card img { width: 100%; height: 200px; object-fit: cover; }
+.product-card h3 { margin: 1rem 0 0.5rem; color: #8B4513; font-size: 1.3rem; }
+.description { padding: 0 1rem; color: #666; font-size: 0.95rem; min-height: 60px; }
+.price { font-size: 1.4rem; color: #8B4513; font-weight: bold; margin: 0.8rem 0 1rem; }
+
+/* ====================== CHECKOUT & INVOICE CONTAINER ====================== */
+.checkout-container, .invoice-container {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 16px;
+    max-width: 1000px;
+    margin: 2rem auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+.checkout-container h2, .invoice-container h2 {
+    color: #8B4513;
+    margin: 2rem 0 1rem;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+/* ====================== TABLES (CART, CHECKOUT, INVOICE) ====================== */
+.summary-table, .invoice-table, #cart-items table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+.summary-table th, .invoice-table th, #cart-items th {
+    background: #C0C0C0;
+    padding: 1rem;
+    text-align: center;
+    font-weight: bold;
+}
+.summary-table td, .invoice-table td, #cart-items td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+.total-row {
+    background: #f5e6d3 !important;
+    font-size: 1.4rem !important;
+    font-weight: bold !important;
+}
+
+/* ====================== BUTTONS ====================== */
+.btn-group {
+    text-align: center;
+    margin: 3rem 0;
+}
+.btn {
+    padding: 1.2rem 3.5rem;
+    margin: 0 1rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+    transition: all 0.3s;
+}
+.btn-confirm { background: #2e7d32; }
+.btn-cancel  { background: #d32f2f; }
+.btn:hover { transform: translateY(-4px); }
+
+/* PRINT BUTTON */
+.print-btn {
+    display: block;
+    margin: 3rem auto;
+    padding: 1rem 3rem;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ====================== INVOICE DETAILS BOX ====================== */
+.invoice-details {
+    background: #f5e6d3;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin: 2rem 0;
+    font-size: 1.1rem;
+}
+
+/* ====================== LINKS ====================== */
+.auth-link { text-align:center; margin:3rem 0; font-size:1.15rem; }
+.auth-link a { color:#8B4513; font-weight:700; border-bottom:2px solid #8B4513; padding-bottom:4px; }
+.auth-link a:hover { color:#A0522D; border-color:#A0522D; }
+
+/* ====================== FOOTER ====================== */
+footer {
+    background: #C0C0C0;
+    color: #000;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+}
+.social-links a { margin:0 1rem; color:#8B4513; font-weight:bold; }
+.social-links a:hover { text-decoration:underline; }
+
+
+@media print {
+    .navbar, footer, .print-btn, .btn-group { display: none !important; }
+    body { background: white; }
+    .invoice-container { box-shadow: none; margin: 0; padding: 2rem; }
+}
+
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 2.5rem;
+    margin: 3rem 0;
+    padding: 0 1rem;
+}
+
+.card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h2 {
+    color: #8B4513;
+    font-size: 1.9rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    border-bottom: 3px solid #C0C0C0;
+    padding-bottom: 0.8rem;
+}
+
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    background: white;
+}
+
+.stats-table th {
+    background: #C0C0C0;
+    padding: 1rem;
+    text-align: left;
+    font-weight: bold;
+}
+
+.stats-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.stats-table td:last-child {
+    text-align: right;
+    font-weight: bold;
+    color: #8B4513;
+}
+
+.stats-table tr:last-child td {
+    border-bottom: none;
+}
+
+.quick-btn {
+    display: block;
+    width: 100%;
+    padding: 1.2rem;
+    margin: 1.2rem 0;
+    background: #8B4513;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.15rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quick-btn:hover {
+    background: #A0522D;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(139,69,19,0.3);
+}
+
+#trn-search {
+    width: 100%;
+    padding: 1rem;
+    margin: 1rem 0;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-family: inherit;
+}
+
+#search-results {
+    margin-top: 1.5rem;
+    max-height: 520px;
+    overflow-y: auto;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 12px;
+    border: 1px solid #eee;
+}
+
+.invoice-item {
+    background: white;
+    padding: 1.3rem;
+    margin: 1rem 0;
+    border-radius: 10px;
+    border-left: 6px solid #8B4513;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    font-size: 1rem;
+}
+
+.invoice-item strong {
+    color: #8B4513;
+}
+
+.no-data {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 3rem 1rem;
+    font-size: 1.3rem;
+}
+
+/* Responsive for dashboard */
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        padding: 0 0.5rem;
+    }
+    .card {
+        padding: 2rem;
+    }
+}
+@media (max-width: 768px) {
+    .nav-links { gap:1rem; flex-wrap: wrap; justify-content: center; }
+    h1 { font-size:2rem; }
+    .checkout-container, .invoice-container { padding: 2rem 1rem; }
+    .btn, .print-btn { display: block; width: 90%; margin: 1rem auto; }
+}

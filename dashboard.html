@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J'dore - Administration Dashboard</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo"><a href="index.html"><img src="../assets/J'dore_Home_Appliances.png" alt="Logo"></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart <span class="cart-badge">0</span></a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="invoices.html">Invoices</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Administration Dashboard</h1>
+        <p style="text-align:center; margin:2rem; color:#666; font-size:1.2rem;">
+            User demographics and invoice management system
+        </p>
+
+        <div class="dashboard-grid">
+
+            <!-- User Demographics -->
+            <div class="card">
+                <h2>User Demographics</h2>
+
+                <h3 style="margin:2rem 0 1rem; color:#8B4513; font-size:1.4rem;">By Gender</h3>
+                <table class="stats-table">
+                    <thead><tr><th>Gender</th><th>Total Users</th></tr></thead>
+                    <tbody id="gender-stats"></tbody>
+                </table>
+
+                <h3 style="margin:2.5rem 0 1rem; color:#8B4513; font-size:1.4rem;">By Age Group</h3>
+                <table class="stats-table">
+                    <thead><tr><th>Age Group</th><th>Total Users</th></tr></thead>
+                    <tbody id="age-stats"></tbody>
+                </table>
+            </div>
+
+            <!-- Admin Actions -->
+            <div class="card">
+                <h2>Admin Quick Actions</h2>
+
+                <button class="quick-btn" onclick="showAllInvoices()">
+                    View ALL Invoices (Console Log)
+                </button>
+
+                <button class="quick-btn" onclick="getUserInvoices()">
+                    Search Invoices by TRN
+                </button>
+
+                <input type="text" id="trn-search" placeholder="Enter TRN (e.g. 123-456-789)">
+
+                <div id="search-results">
+                    <p class="no-data">Enter a TRN above and click Search to view invoices</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>J'dore Home Appliances 2025 | Email: jdorehomeapplicanes@gmail.com | 876-213-3955</p>
+        <div class="social-links">
+            <a href="https://wa.me/18762133955">WhatsApp</a>
+            <a href="https://instagram.com">Instagram</a>
+            <a href="https://twitter.com">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

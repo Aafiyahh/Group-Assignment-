@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J'dore - Checkout</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><a href="index.html"><img src="../assets/J'dore_Home_Appliances.png" alt="Logo"></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart <span class="cart-badge">0</span></a></li>
+                <li><a href="checkout.html" class="active">Checkout</a></li>
+                <li><a href="invoices.html">Invoices</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="checkout-container">
+            <h1>Checkout Here</h1>
+            <p style="text-align:center;color:#666;margin-bottom:3rem;">Complete your purchase securely</p>
+
+            <h2>Your Order Summary</h2>
+            <table class="summary-table">
+                <thead>
+                    <tr>
+                        <th>Item</th><th>Qty</th><th>Price</th><th>Subtotal</th>
+                        <th>Discount (10%)</th><th>Tax (16.5%)</th><th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="checkout-items"></tbody>
+                <tfoot>
+                    <tr class="total-row">
+                        <td colspan="6"><strong>GRAND TOTAL:</strong></td>
+                        <td><strong>$<span id="checkout-total">0</span></strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <h2>Your Shipping Details</h2>
+            <form id="checkout-form">
+                <div class="form-group"><label>Full Name</label><input type="text" id="shipping-name" required></div>
+                <div class="form-group"><label>Shipping Address</label><textarea id="shipping-address" rows="3" required></textarea></div>
+                <div class="form-group"><label>Phone Number</label><input type="text" id="shipping-phone" required></div>
+
+                <h2>Payment Information</h2>
+                <div class="form-group"><label>Cardholder Name</label><input type="text" id="card-name" required></div>
+                <div class="form-group"><label>Card Number</label><input type="text" id="card-number" required maxlength="19" placeholder="1234 5678 9012 3456"></div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+                    <div class="form-group"><label>Expiry Date</label><input type="text" id="card-expiry" required placeholder="MM/YY"></div>
+                    <div class="form-group"><label>CVV</label><input type="text" id="card-cvv" required maxlength="4" placeholder="123"></div>
+                </div>
+                <div class="form-group"><label>Amount Paying (JMD)</label><input type="text" id="payment-amount" required placeholder="e.g. 100000.10" style="font-weight:bold; color:#2e7d32;">
+                <div class="btn-group">
+                    <button type="submit" class="btn btn-confirm">Confirm & Pay Now</button>
+                    <button type="button" class="btn btn-cancel" onclick="location.href='cart.html'">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>J'dore Home Appliances 2025 | Email: jdorehomeapplicanes@gmail.com | 876-213-3955</p>
+        <div class="social-links">
+            <a href="https://wa.me/18762133955">WhatsApp</a>
+            <a href="https://instagram.com">Instagram</a>
+            <a href="https://twitter.com">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
